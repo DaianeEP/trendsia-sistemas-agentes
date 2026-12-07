@@ -17,7 +17,7 @@ Repositório criado para registrar minha jornada na formação TrendsIA, reunind
 Projeto: [Classificador Inteligente de Mensagens](https://github.com/DaianeEP/classificador-inteligente-de-mensagens)
 
 ### P1
-- Em desenvolvimento
+- Análise de viabilidade para um caso real
   
 ### P2
 - Em desenvolvimento
