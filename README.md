@@ -19,7 +19,7 @@ Projeto: [Classificador Inteligente de Mensagens](https://github.com/DaianeEP/cl
 ### P1
 - Análise de viabilidade para um caso real
 
-Projeto: [Análise Viabilidade IA Atendimento Acadêmico] (https://github.com/DaianeEP/analise-viabilidade-ia-atendimento-academico-)
+Projeto: [Análise Viabilidade IA Atendimento Acadêmico](https://github.com/DaianeEP/analise-viabilidade-ia-atendimento-academico-)
 
 ### P2
 - Em desenvolvimento
